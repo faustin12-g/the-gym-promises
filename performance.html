@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    let f = document.createDocumentFragment()
+    for(let i=0; i<200; i++)
+{
+    let p = document.createElement('p')
+    p.innerHTML = `this is a paragraph number ${i}`
+    f.appendChild(p)
+}
+document.body.appendChild(f);
+</script>
+</html>
